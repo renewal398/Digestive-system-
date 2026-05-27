@@ -1,0 +1,6 @@
+{
+  "name": "Digestive System NMCN Practice Exam",
+  "description": "An interactive practice exam with 100 questions on the anatomy, physiology, and pathology of the digestive system for NMCN exam prep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
